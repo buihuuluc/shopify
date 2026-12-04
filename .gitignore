@@ -1,0 +1,15 @@
+# Answer key for the cleaning exercise (do not publish)
+data/ANSWER_KEY.txt
+
+# Data folder (simulated data can be regenerated with generate_shopify_data.py)
+data/*.csv
+
+# Personal daily notes
+NOTES.md
+
+# Python and tools
+.venv/
+Env/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
